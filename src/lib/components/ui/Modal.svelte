@@ -1,6 +1,7 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
 	import { X } from '@lucide/svelte';
+	import { i18n } from '$lib/i18n';
 
 	interface Props {
 		open: boolean;
@@ -87,7 +88,7 @@
 			{#if title}
 				<div class="flex shrink-0 items-center justify-between border-b border-border px-6 py-4">
 					<h2 class="text-lg font-semibold">{title}</h2>
-					<button class="text-text-muted hover:text-text-primary" onclick={onclose} aria-label="Fermer"><X size={18} strokeWidth={2} /></button>
+					<button class="text-text-muted hover:text-text-primary" onclick={onclose} aria-label={i18n.t('common.actions.close')}><X size={18} strokeWidth={2} /></button>
 				</div>
 			{/if}
 

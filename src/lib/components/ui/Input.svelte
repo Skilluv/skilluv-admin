@@ -1,5 +1,6 @@
 <script lang="ts">
 	import type { HTMLInputAttributes } from 'svelte/elements';
+	import { i18n } from '$lib/i18n';
 
 	interface Props extends HTMLInputAttributes {
 		label?: string;
@@ -52,7 +53,7 @@
 				type="button"
 				class="absolute right-3 top-1/2 -translate-y-1/2 text-text-muted hover:text-text-primary"
 				onclick={() => (showPassword = !showPassword)}
-				aria-label={showPassword ? 'Masquer le mot de passe' : 'Afficher le mot de passe'}
+				aria-label={showPassword ? i18n.t('common.a11y.hidePassword') : i18n.t('common.a11y.showPassword')}
 			>
 				{#if showPassword}
 					<svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">

@@ -79,7 +79,7 @@
 			<button
 				class="absolute inset-0 flex items-center justify-center bg-black/30 transition-opacity hover:bg-black/40"
 				onclick={togglePlay}
-				aria-label="Play"
+				aria-label={i18n.t('admin.replayPlayer.play')}
 			>
 				<div class="flex h-16 w-16 items-center justify-center rounded-full bg-accent/90 text-2xl text-accent-fg shadow-lg">
 					▶
@@ -94,7 +94,7 @@
 		<button
 			class="flex h-8 w-8 items-center justify-center rounded-lg text-text-muted hover:text-text-primary"
 			onclick={togglePlay}
-			aria-label={playing ? 'Pause' : 'Play'}
+			aria-label={playing ? i18n.t('admin.replayPlayer.pause') : i18n.t('admin.replayPlayer.play')}
 		>
 			{playing ? '⏸' : '▶'}
 		</button>
