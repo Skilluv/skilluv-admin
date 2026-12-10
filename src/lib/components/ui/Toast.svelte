@@ -2,6 +2,7 @@
 	import { toast } from '$stores/toast.svelte';
 	import type { Component } from 'svelte';
 	import { CheckCircle2, XCircle, AlertTriangle, Info, X } from '@lucide/svelte';
+	import { i18n } from '$lib/i18n';
 
 	const typeStyles: Record<string, string> = {
 		success: 'border-success/30 bg-success/10 text-success',
@@ -31,7 +32,7 @@
 				<button
 					class="shrink-0 opacity-60 hover:opacity-100"
 					onclick={() => toast.dismiss(item.id)}
-					aria-label="Fermer"
+					aria-label={i18n.t('common.actions.close')}
 				>
 					<X size={14} strokeWidth={2} />
 				</button>

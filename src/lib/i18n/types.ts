@@ -17,6 +17,11 @@ export interface Translations {
 			loading: string;
 			sending: string;
 		};
+		a11y: {
+			showPassword: string;
+			hidePassword: string;
+			removeTag: string;
+		};
 		nav: {
 			home: string;
 			challenges: string;
@@ -3423,6 +3428,8 @@ export interface Translations {
 		};
 		replayPlayer: {
 			originalDuration: string;
+			play: string;
+			pause: string;
 		};
 		shareButton: {
 			linkCopied: string;

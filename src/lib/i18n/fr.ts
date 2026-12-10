@@ -8,6 +8,10 @@ export const fr: Translations = {
 			previous: 'Précédent', submit: 'Soumettre', confirm: 'Confirmer', close: 'Fermer',
 			create: 'Créer', loading: 'Chargement...', sending: 'Envoi...'
 		},
+		a11y: {
+			showPassword: 'Afficher le mot de passe', hidePassword: 'Masquer le mot de passe',
+			removeTag: 'Retirer {tag}'
+		},
 		nav: {
 			home: 'Accueil', challenges: 'Challenges', leaderboards: 'Classements',
 			profile: 'Profil', settings: 'Paramètres', notifications: 'Notifications',
@@ -3251,7 +3255,9 @@ export const fr: Translations = {
 			clearAll: 'Tout retirer'
 		},
 		replayPlayer: {
-			originalDuration: 'Durée originale'
+			originalDuration: 'Durée originale',
+			play: 'Lecture',
+			pause: 'Pause'
 		},
 		shareButton: {
 			linkCopied: 'Lien copié !',

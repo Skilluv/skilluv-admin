@@ -16,6 +16,10 @@ export const ar: Translations = {
 			previous: 'السابق', submit: 'إرسال', confirm: 'تأكيد', close: 'إغلاق',
 			create: 'إنشاء', loading: 'جاري التحميل...', sending: 'جاري الإرسال...'
 		},
+		a11y: {
+			showPassword: 'إظهار كلمة المرور', hidePassword: 'إخفاء كلمة المرور',
+			removeTag: 'إزالة {tag}'
+		},
 		nav: {
 			home: 'الرئيسية', challenges: 'التحديات', leaderboards: 'التصنيفات',
 			profile: 'الملف الشخصي', settings: 'الإعدادات', notifications: 'الإشعارات',
@@ -3255,7 +3259,9 @@ export const ar: Translations = {
 			clearAll: 'إزالة الكل'
 		},
 		replayPlayer: {
-			originalDuration: 'المدة الأصلية'
+			originalDuration: 'المدة الأصلية',
+			play: 'تشغيل',
+			pause: 'إيقاف مؤقت'
 		},
 		shareButton: {
 			linkCopied: 'تم نسخ الرابط!',

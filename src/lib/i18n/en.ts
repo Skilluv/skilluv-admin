@@ -8,6 +8,10 @@ export const en: Translations = {
 			previous: 'Previous', submit: 'Submit', confirm: 'Confirm', close: 'Close',
 			create: 'Create', loading: 'Loading...', sending: 'Sending...'
 		},
+		a11y: {
+			showPassword: 'Show password', hidePassword: 'Hide password',
+			removeTag: 'Remove {tag}'
+		},
 		nav: {
 			home: 'Home', challenges: 'Challenges', leaderboards: 'Leaderboards',
 			profile: 'Profile', settings: 'Settings', notifications: 'Notifications',
@@ -3249,7 +3253,9 @@ export const en: Translations = {
 			clearAll: 'Clear all'
 		},
 		replayPlayer: {
-			originalDuration: 'Original duration'
+			originalDuration: 'Original duration',
+			play: 'Play',
+			pause: 'Pause'
 		},
 		shareButton: {
 			linkCopied: 'Link copied!',

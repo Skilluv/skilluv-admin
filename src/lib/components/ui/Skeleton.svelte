@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { i18n } from '$lib/i18n';
+
 	interface Props {
 		class?: string;
 		rounded?: 'sm' | 'md' | 'lg' | 'xl' | 'full';
@@ -18,5 +20,5 @@
 <div
 	class="animate-[skeleton-pulse_1.5s_ease-in-out_infinite] bg-surface-overlay {radiusMap[rounded]} {className}"
 	role="status"
-	aria-label="Chargement..."
+	aria-label={i18n.t('common.actions.loading')}
 ></div>

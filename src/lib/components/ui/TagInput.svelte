@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { X } from '@lucide/svelte';
+	import { i18n } from '$lib/i18n';
 
 	// Free-form tag input. Distinct from <MultiSelect>, which picks from a
 	// closed list: here the values are arbitrary strings the operator types
@@ -91,7 +92,7 @@
 						remove(tag);
 					}}
 					class="text-text-muted transition-colors hover:text-error"
-					aria-label="Retirer {tag}"
+					aria-label={i18n.t('common.a11y.removeTag', { tag })}
 				>
 					<X size={12} strokeWidth={2.5} />
 				</button>
