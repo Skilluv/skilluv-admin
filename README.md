@@ -63,7 +63,7 @@ cp .env.example .env
 npm run dev
 ```
 
-The admin panel opens on `http://localhost:5173`.
+The admin panel opens on `http://localhost:5174`.
 
 ## Scripts
 

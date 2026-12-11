@@ -34,7 +34,7 @@ cp .env.example .env
 npm run dev
 ```
 
-Ouvre http://localhost:5173. L'interface admin communique avec le backend via son URL configuree dans `.env`.
+Ouvre http://localhost:5174. L'interface admin communique avec le backend via son URL configuree dans `.env`.
 
 ---
 
