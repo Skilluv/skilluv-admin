@@ -12,7 +12,7 @@ Ce depot fournit l'interface web utilisee par les administrateurs de Skilluv pou
 
 ## Prerequis
 
-- Node.js 22 ou superieur
+- Node.js 24.18.0 ou une version 24.x ultérieure
 - npm 10 ou superieur
 - Un backend Skilluv en cours d'execution (voir [skilluv-backend](https://github.com/skilluv/skilluv-backend))
 

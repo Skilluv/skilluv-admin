@@ -51,7 +51,7 @@ Roadmap for the remaining MVP phases (M3 orientations catalog + M4 enterprise ty
 
 ## Quick start
 
-**Prerequisites**: Node.js 22+, npm 10+, and a running Skilluv backend on port 3001.
+**Prerequisites**: Node.js 24.18.0 or a later 24.x release, npm 10+, and a running Skilluv backend on port 3001.
 
 ```bash
 git clone https://github.com/skilluv/skilluv-admin.git
@@ -96,7 +96,7 @@ npm run test:e2e:ui     # interactive Playwright UI
 
 ## Docker
 
-Multi-stage `Dockerfile` (Node 22 alpine, non-root `node` user, HEALTHCHECK). Compose file mirrors the dev port so URLs stay familiar.
+Multi-stage `Dockerfile` (Node 24 Alpine, non-root `node` user, HEALTHCHECK). Compose file mirrors the dev port so URLs stay familiar.
 
 ```bash
 # Standalone build + run (backend expected at BACKEND_INTERNAL_URL)
