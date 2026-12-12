@@ -71,6 +71,7 @@
 	let overflowCount = $derived(Math.max(0, value.length - maxChips));
 
 	function toggleValue(v: string) {
+		if (disabled) return;
 		if (value.includes(v)) {
 			value = value.filter((x) => x !== v);
 		} else {
@@ -81,12 +82,14 @@
 
 	function removeChip(e: MouseEvent, v: string) {
 		e.stopPropagation();
+		if (disabled) return;
 		value = value.filter((x) => x !== v);
 		onchange?.(value);
 	}
 
 	function clearAll(e: MouseEvent) {
 		e.stopPropagation();
+		if (disabled) return;
 		value = [];
 		query = '';
 		onchange?.(value);
@@ -94,6 +97,7 @@
 
 	async function toggleOpen(e: Event) {
 		e.stopPropagation();
+		if (disabled) return;
 		open = !open;
 		if (open && searchable) {
 			await tick();
@@ -168,6 +172,7 @@
 						{labelMap.get(v) ?? v}
 						<button
 							type="button"
+							{disabled}
 							onclick={(e) => removeChip(e, v)}
 							aria-label={i18n.t('admin.multiSelect.remove')}
 							class="rounded hover:bg-primary/20"
@@ -187,6 +192,7 @@
 		{#if value.length > 0}
 			<button
 				type="button"
+				{disabled}
 				onclick={clearAll}
 				aria-label={i18n.t('admin.multiSelect.clearAll')}
 				class="shrink-0 rounded-full p-0.5 text-text-muted hover:bg-surface-overlay hover:text-text-primary"
@@ -230,6 +236,7 @@
 					{@const checked = value.includes(it.value)}
 					<button
 						type="button"
+						{disabled}
 						role="option"
 						aria-selected={checked}
 						onclick={() => toggleValue(it.value)}
